@@ -28,8 +28,6 @@ Keys:
 dotnet build .\\ModProjects\\BlacksmithMaster.RespecMod\\BlacksmithMaster.RespecMod.csproj -c Release
 ```
 
-If NuGet restore is blocked, use the Roslyn offline compile flow already documented in `AGENTS.md`.
-
 ## Install
 Copy:
 `ModProjects\\BlacksmithMaster.RespecMod\\bin\\Release\\net48\\BlacksmithMaster.RespecMod.dll`
